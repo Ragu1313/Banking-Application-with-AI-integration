@@ -1,0 +1,15 @@
+spring.application.name=bankapp
+
+grok.api.key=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
+grok.api.url=https://api.groq.com/openai/v1/chat/completions
+
+spring.datasource.url=jdbc:mysql://localhost:3306/bankdb
+spring.datasource.username=root
+spring.datasource.password=root@39
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+spring.mvc.view.prefix=/WEB-INF/views/
+spring.mvc.view.suffix=.jsp
